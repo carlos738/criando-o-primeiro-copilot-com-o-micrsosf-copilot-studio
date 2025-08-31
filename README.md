@@ -1,4 +1,4 @@
-# criando-o-primeiro-copilot-com-o-micrsosf-copilot-studio
+# criando-o-primeiro-copilot-com-o-micrsosft-copilot-studio
 
 # Projeto: Guia Completo sobre Microsoft Copilot
 
